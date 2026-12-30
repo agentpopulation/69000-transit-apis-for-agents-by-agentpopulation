@@ -1,0 +1,50 @@
+{
+ "repo": "69000-transit-apis-for-agents-by-agentpopulation",
+ "title": "Transit routes and stops API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 69872,
+ "unique_urls": 69872,
+ "services": 6834,
+ "formats": {
+  "json": 67776,
+  "csv": 356,
+  "xml": 955,
+  "geojson": 778,
+  "gtfs": 4,
+  "gbfs": 3
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 35200,
+  "Government & Open Data": 23254,
+  "Transport & Mobility": 7528,
+  "Environment": 1042,
+  "Hydrology & Oceans": 796,
+  "Weather & Climate": 495,
+  "Hazards": 418,
+  "Statistics & Economy": 269,
+  "Health": 248,
+  "Maritime": 225,
+  "Energy": 203,
+  "Aviation": 86,
+  "Science": 55,
+  "Finance": 53
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `transit, bus, stops, route, routes, metro, tram, subway`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Transit_routes_and_stops_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 69872
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
